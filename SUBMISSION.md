@@ -2,7 +2,7 @@
 **Candidate Name:** Sohail Ali Mallick
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1726
 **GitHub Repository Link:** https://github.com/Supremex6574/yubi-challenge-4
-**Target Commit Hash:** REPLACE_WITH_COMMIT_SHA
+**Target Commit Hash:** c49cb56
 
 ## 1. Problem Definition
 Voice agents handle 100k+ lending and collection calls a day. One utterance can leak a card number, promise an unauthorised waiver, disclose a balance before identity is verified, or harass a borrower. Every agent turn must be audited in real time, and critical breaches must be blocked before the utterance completes.
